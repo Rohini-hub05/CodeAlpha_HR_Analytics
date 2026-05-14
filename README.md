@@ -36,7 +36,7 @@ An interactive HR Analytics Dashboard built using HTML, CSS, and JavaScript base
 - IBM HR Analytics Dataset
 
 ## 👤 Author
-**Rohini S**  
+Rohini
 CodeAlpha Internship — Power BI / Data Analytics Track  
 [LinkedIn Profile](https://www.linkedin.com/in/rohini-s-a1885a353)
 
